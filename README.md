@@ -14,3 +14,14 @@ Only for ambiguous, high-risk, unauthorized, or unverified corrections.
 
 
 
+## Technology Stack
+
+| Layer | Recommended Technology | Purpose |
+|---|---|---|
+| Agent Orchestration | **LangGraph** | Controls agent workflow and orchestration |
+| Programming Language | **Python** | Core development and business logic |
+| LLM | **OpenAI API** | Reasoning and root cause analysis |
+| Database | **PostgreSQL** | Stores claims exceptions and execution history |
+| API Layer | **FastAPI** | Connects to existing claims systems |
+| Validation | **Python Business Rules** | Validates and verifies corrections |
+| Monitoring | **LangSmith** | Traces, monitors, and evaluates agent execution |
