@@ -1,7 +1,7 @@
 # ClaimAssure-AI
-Autonomous Claims Exception Detection, Correction &amp; Recovery
+Vision: An intelligent agent that identifies why claims processing fails, fixes eligible issues, reprocesses claims, and verifies successful resolution—with human intervention only when necessary.
 
-### Problem: 
+### First Problem: 
 Insurance claims processing exceptions caused by data inconsistencies, reconciliation errors, and workflow failures.
 
 ### Primary outcome: 
