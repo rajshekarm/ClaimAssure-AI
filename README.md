@@ -6,3 +6,6 @@ Insurance claims processing exceptions caused by data inconsistencies, reconcili
 
 ### Primary outcome: 
 Automatically resolve eligible exceptions, validate the correction, and reprocess the claim.
+
+### Human involvement: 
+Only for ambiguous, high-risk, unauthorized, or unverified corrections.
